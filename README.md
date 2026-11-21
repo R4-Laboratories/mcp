@@ -1,4 +1,14 @@
+![mcp provisional UOR Foundation illustration, not an approved project mark](assets/readme-banner-PLACEHOLDER.png)
+
+*Illustrative PNG placeholder; project branding pending UOR Foundation review.*
+
 # MCP
+
+**A modeled Model Context Protocol server core in LexLean.** The source includes formalized protocol types; passing the independent MCP conformance suite is not established here.
+
+[Current status](#status) · [Protocol conformance](CONFORMANCE.md) · [Protocol core](#repository) · [Transport](TRANSPORT.md) · [Verification](VERIFICATION.md) · [License](LICENSE-MIT)
+
+[![Conformance: not established](https://img.shields.io/badge/conformance-not%20established-718096)](CONFORMANCE.md) [![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-718096)](LICENSE-MIT)
 
 The [Model Context Protocol](https://modelcontextprotocol.io) revision
 `2026-07-28`, implemented as a server protocol core in
